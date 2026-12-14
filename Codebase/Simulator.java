@@ -17,7 +17,7 @@ public class Simulator {
             System.out.println("1. Check Data");
             System.out.println("2. Supervisor Actions");
             System.out.println("3. Employee Actions");
-            System.out.println("4. Attendance (mark absent / present)");
+            System.out.println("4. Attendance");
             System.out.println("0. Exit");
             choice = readInt("Choose: ");
             if (choice == 1) checkData(data);
