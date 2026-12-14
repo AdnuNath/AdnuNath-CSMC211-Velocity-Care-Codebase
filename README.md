@@ -6,13 +6,13 @@ The project focuses on keeping track of staff assignments, checking whether area
 
 ## Features
 
-- **View campus information** - Check clusters, buildings, supervisors, and staff assignments.
-- **Check staff coverage** - See how many personnel are assigned to each area and whether the area is understaffed.
-- **Manage relief assignments** - Allow supervisors to assign available relievers to areas that need additional staff.
-- **Approve overtime** - Let supervisors mark an area as busy when overtime is approved.
-- **Record attendance** - Mark an employee as absent or present and update the personnel count of their assigned area.
-- **Simulate employee work** - Choose an employee and run the work action for their role.
-- **View staff by category** - Group personnel by employment status, assigned area, or shift.
+- **View campus information** – Check clusters, buildings, supervisors, and staff assignments.
+- **Check staff coverage** – See how many personnel are assigned to each area and whether the area is understaffed.
+- **Manage relief assignments** – Allow supervisors to assign available relievers to areas that need additional staff.
+- **Approve overtime** – Let supervisors mark an area as busy when overtime is approved.
+- **Record attendance** – Mark an employee as absent or present and update the personnel count of their assigned area.
+- **Simulate employee work** – Choose an employee and run the work action for their role.
+- **View staff by category** – Group personnel by employment status, assigned area, or shift.
 
 ## Staff and Campus Setup
 
@@ -32,26 +32,48 @@ The names, assignments, and counts are sample data used for the simulation. They
 
 ## Project Structure
 
-All Java source files are inside the `Codebase` folder.
+All Java source files are inside the `Codebase` folder. The classes are organized around the campus areas, clusters, and different types of personnel.
+
+### Class Organization
+
+The personnel classes follow this inheritance structure:
+
+```text
+Utility (abstract)
+├── JanitorialStaff (abstract)
+│   ├── Janitor
+│   ├── Gardener
+│   ├── Grasscutter
+│   └── Bagani
+├── SkilledWorker (abstract)
+│   ├── PPASkilledWorker
+│   └── CSOOSkilledWorker
+├── Supervisor
+└── Driver
+```
+
+`Utility` contains the common information and actions shared by all personnel. `JanitorialStaff` and `SkilledWorker` group roles that have similar responsibilities. The other classes define the work performed by each specific role.
+
+### Source Files
 
 | File | Purpose |
 |---|---|
-| `Main.java` | Starts the program and creates the simulation data. |
-| `Simulator.java` | Displays the console menu and handles user choices. |
-| `SimulationData.java` | Creates the sample campus areas, clusters, personnel, and supervisors. |
-| `Area.java` | Represents a campus area and tracks its personnel count and staffing requirement. |
-| `Cluster.java` | Groups campus areas and checks which areas are understaffed. |
-| `Utility.java` | Base class for personnel, with shared details and actions. |
-| `JanitorialStaff.java` | Base class for janitorial roles. |
-| `Janitor.java` | Represents janitors and reliever janitors. |
-| `Gardener.java` | Represents gardening personnel. |
-| `Grasscutter.java` | Represents grass-cutting personnel. |
-| `Bagani.java` | Represents Bagani personnel. |
-| `Driver.java` | Represents drivers and their transport routes. |
-| `SkilledWorker.java` | Base class for skilled workers. |
-| `CSOOSkilledWorker.java` | Represents CSOO skilled workers. |
-| `PPASkilledWorker.java` | Represents PPA skilled workers. |
-| `Supervisor.java` | Handles cluster coverage checks, relief requests, and overtime approval. |
+| `Main.java` | Entry point of the program. It creates the simulation data and starts the simulator. |
+| `Simulator.java` | Displays the menus and handles the user's choices, including checking data, supervisor actions, employee actions, and attendance. |
+| `SimulationData.java` | Sets up the sample campus areas, clusters, personnel, relievers, and supervisors. |
+| `Area.java` | Represents a campus area and keeps track of its personnel count, required personnel, building or ground type, floor, and busy status. |
+| `Cluster.java` | Groups areas under one cluster, keeps its assigned supervisor, and checks for understaffed areas. |
+| `Utility.java` | Abstract parent class for all personnel. Holds shared details such as ID, name, assigned area, employment status, shift, and attendance status. |
+| `JanitorialStaff.java` | Abstract class for personnel assigned to janitorial and grounds-related work. |
+| `Janitor.java` | Represents janitors who maintain indoor areas. Irregular janitors can also serve as relievers. |
+| `Gardener.java` | Represents personnel who maintain plants and landscaped grounds. |
+| `Grasscutter.java` | Represents personnel who maintain grass and open grounds. |
+| `Bagani.java` | Represents personnel who handle heavy-load transfers around the campus. |
+| `SkilledWorker.java` | Abstract class for skilled workers and their assigned office. |
+| `PPASkilledWorker.java` | Represents skilled workers under the Physical Plant Administration (PPA). |
+| `CSOOSkilledWorker.java` | Represents skilled workers under the Campus Services and Operations Office (CSOO). |
+| `Supervisor.java` | Represents personnel assigned to oversee a cluster, check staffing coverage, request relievers, and approve overtime. |
+| `Driver.java` | Represents drivers who transport passengers along assigned routes. |
 
 ## How to Run
 
