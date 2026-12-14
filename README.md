@@ -84,7 +84,3 @@ The main menu will appear in the terminal. Enter the number of the action you wa
 - This is a console-based simulation, not a web or desktop application.
 - The program uses predefined sample data from `SimulationData.java`.
 - Changes made while the program is running are kept in memory only. They are not saved to a database or file, so the original sample data is loaded again when the program is restarted.
-
-## About the Project
-
-Velocity Care was developed as an academic project for **CSMC211**. It demonstrates object-oriented programming concepts in Java through a practical simulation of campus utility personnel management.
