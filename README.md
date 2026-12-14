@@ -6,13 +6,13 @@ The project focuses on keeping track of staff assignments, checking whether area
 
 ## Features
 
-- **View campus information** – Check clusters, buildings, supervisors, and staff assignments.
-- **Check staff coverage** – See how many personnel are assigned to each area and whether the area is understaffed.
-- **Manage relief assignments** – Allow supervisors to assign available relievers to areas that need additional staff.
-- **Approve overtime** – Let supervisors mark an area as busy when overtime is approved.
-- **Record attendance** – Mark an employee as absent or present and update the personnel count of their assigned area.
-- **Simulate employee work** – Choose an employee and run the work action for their role.
-- **View staff by category** – Group personnel by employment status, assigned area, or shift.
+- **View campus information** - Check clusters, buildings, supervisors, and staff assignments.
+- **Check staff coverage** - See how many personnel are assigned to each area and whether the area is understaffed.
+- **Manage relief assignments** - Allow supervisors to assign available relievers to areas that need additional staff.
+- **Approve overtime** - Let supervisors mark an area as busy when overtime is approved.
+- **Record attendance** - Mark an employee as absent or present and update the personnel count of their assigned area.
+- **Simulate employee work** - Choose an employee and run the work action for their role.
+- **View staff by category** - Group personnel by employment status, assigned area, or shift.
 
 ## Staff and Campus Setup
 
