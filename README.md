@@ -106,3 +106,11 @@ The main menu will appear in the terminal. Enter the number of the action you wa
 - This is a console-based simulation, not a web or desktop application.
 - The program uses predefined sample data from `SimulationData.java`.
 - Changes made while the program is running are kept in memory only. They are not saved to a database or file, so the original sample data is loaded again when the program is restarted.
+
+
+## Documentation
+
+For a more detailed explanation of the Velocity Care project, including its background, objectives, system design, and implementation, you may refer to the accompanying thesis paper.
+
+- **LaTex Document: ** You can find the PDF version inside the `LaTex Document` folder of this repository.
+- **Overleaf Project: ** View the paper on Overleaf. [Here] (https://www.overleaf.com/project/6b1fc0c7181e8738baba3006/share#78ea1ddf1f023d4680de41d96e22c69c506a70d48f77d667)
